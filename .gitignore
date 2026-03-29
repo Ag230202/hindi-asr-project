@@ -3,4 +3,6 @@ josh_venv/
 q3_detailed_results.csv
 q3_low_confidence_results.csv
 q3_word_classification.csv
-
+models/
+data/
+results/
